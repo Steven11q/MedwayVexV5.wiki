@@ -6,9 +6,11 @@ After installing Vscode and the plugin I couldn't get the brain to connect. To f
 
 `KERNEL=="ttyUSB[0-9]*",MODE="0666"`
 `KERNEL=="ttyACM[0-9]*",MODE="0666"`
+After, I then ran:
+'sudo usermod -a -G dialout $USER'
 
 After that I could connect the brain but I couldent get c++ code to properly compile so I had to install 
-ncurses5-compat-libs
+ncurses5-compat-libs (check the debug because it will be probably be different for you)
 May or may not be necessary but I also made links for ncurses
 ln -s /usr/lib/libncursesw.so.6 /usr/lib/libtinfo.so.5
 sudo link /lib/libncursesw.so.6.2 /lib/libncurses.so.5
